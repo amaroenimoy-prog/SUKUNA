@@ -33,7 +33,7 @@ jobs:
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
-          name: enim_totem_doll-jar
+          name: sukuna_heian_era-jar
           path: |
             work/sukuna-mod/build/libs/*.jar
             !work/sukuna-mod/build/libs/*-sources.jar
